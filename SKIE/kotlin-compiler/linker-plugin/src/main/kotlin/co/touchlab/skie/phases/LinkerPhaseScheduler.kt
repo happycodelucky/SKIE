@@ -9,6 +9,7 @@ import co.touchlab.skie.phases.apinotes.ApiNotesGenerationPhase
 import co.touchlab.skie.phases.apinotes.MoveBridgesToTopLevelPhase
 import co.touchlab.skie.phases.debug.DumpSwiftApiPhase
 import co.touchlab.skie.phases.debug.VerifyDescriptorProviderConsistencyPhase
+import co.touchlab.skie.phases.features.companions.CompanionToStaticsPhase
 import co.touchlab.skie.phases.features.defaultarguments.DefaultArgumentGenerator
 import co.touchlab.skie.phases.features.defaultarguments.RemoveConflictingDefaultArgumentOverloadsPhase
 import co.touchlab.skie.phases.features.enums.EnumEntryRenamingPhase
@@ -229,6 +230,8 @@ class LinkerPhaseScheduler : SkiePhaseScheduler {
             SealedInteropGenerator(context),
 
             FileScopeConvertorPhase(context),
+
+            CompanionToStaticsPhase(context),
 
             ExhaustiveEnumsGenerator.NestedTypeDeclarationsPhase,
 

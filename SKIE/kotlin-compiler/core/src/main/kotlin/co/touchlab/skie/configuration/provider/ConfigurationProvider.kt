@@ -19,6 +19,7 @@ import co.touchlab.skie.configuration.SealedInterop
 import co.touchlab.skie.configuration.SimpleFunctionConfiguration
 import co.touchlab.skie.configuration.SkieConfiguration
 import co.touchlab.skie.configuration.SkieVisibility
+import co.touchlab.skie.configuration.StaticCompanions
 import co.touchlab.skie.configuration.SuppressSkieWarning
 import co.touchlab.skie.configuration.SuspendInterop
 import co.touchlab.skie.configuration.ValueParameterConfiguration
@@ -54,6 +55,7 @@ class ConfigurationProvider(
         SealedInterop.Case.Visible,
         SealedInterop.Case.Name,
         SkieVisibility,
+        StaticCompanions.Enabled,
         SuppressSkieWarning.NameCollision,
         SuspendInterop.Enabled,
         SwiftCompilerConfigurationKeys.SwiftVersion,
